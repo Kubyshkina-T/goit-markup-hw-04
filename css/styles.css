@@ -1,0 +1,346 @@
+/* #region default */
+h1,
+h2,
+h3,
+h4, 
+h5, h6,
+p {
+    margin: 0;
+    padding-left: 0;
+}
+ul {
+    margin: 0;
+    padding-left: 0;
+}
+img {
+    display: block;
+}
+
+.container {
+    max-width: 1158px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0 auto;
+}
+
+/* #endregion default */
+/* #region Header */
+body {
+font-family: 'Roboto', sans-serif;
+font-weight:400;
+color:#434455 ;
+background-color:#FFFFFF ;
+}
+.page-header{
+border-bottom: 1px solid #E7E9FC;
+}
+.header-container {
+    display: flex;
+    align-items: center;
+}
+header {
+    color:#FFFFFF;
+}
+.logo {
+    text-transform: uppercase;
+    color:#4D5AE5;
+    font-family: 'Raleway', sans-serif; 
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 18px ;
+    line-height: 1.17;
+    letter-spacing: 0.03em;
+ }
+
+.logo-dark {
+    color:#2E2F42;
+    font-size: 18px;
+    line-height: 1.17;
+}
+.menu {
+  color:#2E2F42;
+font-size: 16px;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+
+}
+.page-nav {
+    letter-spacing: 0.02em;
+color:#2E2F42;
+font-size: 16px;
+line-height: 1.5;
+text-decoration: none;
+ list-style-type: none;
+display: flex;
+align-items: center;
+gap: 40px;
+}
+
+.page-nav .link:hover,
+.page-nav .link:focus {
+color:#404BBF;
+}
+.link {
+   color: #2E2F42;  
+ font-weight: 500 ;
+font-style: normal;
+ text-decoration: none; 
+letter-spacing: 0.02em;
+padding: 24px 0;
+display: block;
+}
+.address-link {
+ color:#434455 ;  
+ font-weight: 400 ;
+font-style: normal;
+ text-decoration: none;
+ font-style: normal;
+ font-size: 16px;
+ line-height: 1.5;
+letter-spacing: 0.02em;
+padding: 24px 0;
+display: block;
+}
+.address-link:hover,
+.address-link:focus {
+    color:#404BBF;
+}
+.contakts {
+font-style: normal;
+margin-left: auto
+}
+
+.address {
+    display: flex;
+    align-items: center;
+    gap:40px;
+}
+.header-logo {
+  padding: 24px 0;  
+  margin-right: 76px;
+}
+/* #endregion Header */
+
+/* #region Section One */
+.main-title{
+    background-color: #2E2F42;
+    padding: 188px 0;
+
+}
+.title {
+    color:#FFFFFF;
+   font-weight: 700;
+    background-color: #2E2F42;
+    font-size: 56px;
+    line-height: 1.07;
+    text-align: center;
+    letter-spacing: 0.02em;
+   margin: 0 auto;
+    max-width: 496px;
+    margin-bottom: 48px;
+}
+.button {
+ background-color: #4D5AE5;  
+font-family: "Roboto", sans-serif;
+font-weight: 500;
+ color: #FFFFFF;
+ font-size: 16px;
+ line-height: 1.5;
+letter-spacing: 0.04em;
+ cursor: pointer;
+ border: none;
+ padding: 16px 32px;
+ border-radius: 4px;
+display:block;
+min-width: 169px;
+margin: 0 auto;
+}
+.button:hover,
+.button:focus{
+    background-color: #404BBF;
+    color:#FFFFFF;
+}
+.main-container {
+text-align: center;
+}
+/* #endregion Section One */
+
+/* #region Sektion Two */
+.section-benefits {
+    padding: 120px 0;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip-path: inset(100%);
+    clip: rect(0 0 0 0);
+    overflow: hidden;
+}
+
+.benefits {
+    color:#434455 ;
+    font-size: 16px;
+    text-decoration: none;
+    list-style-type: none;
+    display: flex;
+    gap: 24px;
+    }
+
+    .li-benefits {
+    width: calc((100% - 24px * 2) / 3);
+    }
+
+.sub-subtitle {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.11;
+    text-align: center;
+    letter-spacing: 0.02em;
+    text-transform: capitalize;
+    color: #2e2f42;
+    margin-bottom: 8px;
+}
+     .paragraph-first {
+line-height: 1.5;
+letter-spacing: 0.02em;
+     }
+/* #endregion Sektion Two */
+
+/* #region Section Tree */
+.team {
+    background-color:#F4F4FD ;
+    padding: 120px 0;
+}
+.sub-title {
+    margin-bottom: 72px;
+font-weight: 700;
+font-size: 36px;
+line-height: 1.11;
+text-align: center;
+letter-spacing: 0.02em;
+text-transform: capitalize;
+color: #2E2F42;
+}
+.list-team {
+text-decoration: none;
+list-style-type: none;
+display: flex;
+gap: 24px;
+}
+.team-card {
+  background-color:#FFFFFF ;  
+  border-radius: 0 0 4px 4px;
+width: calc((100% - 24px * 3) / 4);
+
+}
+.team-container {
+   box-sizing: border-box;
+padding: 32px 0;
+   text-align: center;
+}
+.sub-subtitle {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+letter-spacing: 0.02em;
+margin-bottom: 8px;
+}
+.paragraph {
+    color:#434455 ;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+}
+/* #endregion Section Tree */ 
+
+/* #region Section Four */
+.portfolio {
+    padding: 120px 0;
+}
+.sub-title-porfolio {
+    margin-bottom: 72px;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.11;
+    text-align: center;
+    letter-spacing: 0.02em;
+    text-transform: capitalize;
+    color: #2E2F42;
+}
+.ul-portfolio {
+text-decoration: none;
+list-style-type: none;
+display: flex;
+flex-wrap:wrap;
+gap:24px;
+}
+
+.ul-portfolio {
+display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    row-gap: 48px;
+    }
+.container-li-portfolio {
+    box-sizing: border-box;
+    align-items: center;
+    padding: 32px 16px;
+    border-bottom: 1px solid #E7E9FC;
+        border-left: 1px solid #E7E9FC;
+        border-right: 1px solid #E7E9FC;
+        }
+.li-portfolio {
+width: calc((100% - 24px * 2) / 3);
+   
+}
+
+.sub-subtitle-portfolio {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    margin-bottom: 8px;
+    text-align: left;
+}
+/* #endregion Section Four */
+
+/* #region Footer */
+.footer {
+    background-color:#2E2F42 ;
+    padding: 100px 0;
+}
+
+.logo-light {
+color: #F4F4FD;
+    font-size: 18px;
+    line-height: 1.17;
+ 
+}
+.paragraph-footer {
+   color: #F4F4FD;
+   font-size: 16px;
+   line-height: 1.5;
+letter-spacing: 0.02em;
+width: 264px;
+}
+.footer-cont{
+    width: 264px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+.footer-logo {
+   margin-bottom: 16px ;
+    display: inline-block;
+}
+
+/* #endregion Footer */
