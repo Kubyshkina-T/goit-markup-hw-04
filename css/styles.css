@@ -456,6 +456,7 @@ width: 264px;
 font-weight: 500;
 color: #FFFFFF;
 margin-bottom: 16px;
+align-content: left;
 }
 .footer-social {
 display: flex;
@@ -485,7 +486,12 @@ align-items: center;
         padding-left: 15px;
         padding-right: 15px;
         margin: 0 auto;
-        /* display: flex; */
+        display: flex; 
         margin-top: -100px;
     }
+/* .social-icon.footer:hover,
+.social-icon.footer:focus {
+    background-color: rgba(49, 208, 170, 1);
+
+}  */
 /* #endregion Footer */
