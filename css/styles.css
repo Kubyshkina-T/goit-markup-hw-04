@@ -328,6 +328,7 @@ margin-bottom: 8px;
 display: flex;
 justify-content: center;
 gap: 24px;
+
 }
 .social-list {
     width: 40px;
@@ -351,6 +352,7 @@ gap: 24px;
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 
 }
 .social-link:hover,
@@ -448,7 +450,7 @@ transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 .footer {
     background-color:#2E2F42 ;
     padding: 100px 0;
-    /* margin-left: 120px; */
+
 }
 
 .logo-light {
@@ -464,17 +466,17 @@ color: #F4F4FD;
 letter-spacing: 0.02em;
 width: 264px;
 }
-.footer-cont{
+ .footer-cont{
     width: 264px;
     padding-top: 100px;
     padding-bottom: 100px;
     margin-left: 120px;
-   
+/*    
     display: flex;
     flex-direction: column;
-    justify-content: left;
+    justify-content: left; */
 
-}
+} 
 .footer-logo {
    margin-bottom: 16px ;
     display: inline-block;
@@ -485,17 +487,8 @@ font-weight: 500;
 color: #FFFFFF;
 margin-bottom: 16px;
 align-content: left;
-}
-.footer-social {
-display: flex;
-align-content: left;
-flex-direction: column;
-align-items: center;
-} 
-.socials {
-    display: flex;
-    align-items: center;
-    gap:16px;
+line-height: 1.5;
+letter-spacing: 0.02em;
 }
 .social-icon-groups{
     padding-right: 16px;
@@ -510,16 +503,21 @@ align-items: center;
         cursor: pointer;
     } 
     .container.footer-social{
-    max-width: 1158px;
-        padding-left: 15px;
-        padding-right: 15px;
-        margin: 0 auto;
-        display: flex; 
-        margin-top: -100px;
+        margin-left: 0px;
+        padding-left: 0px;
     }
-/* .social-icon.footer:hover,
-.social-icon.footer:focus {
-    background-color: rgba(49, 208, 170, 1);
-
-}  */
+.all-footer{
+display: flex;
+    align-items: baseline;
+} 
+        .social-icon-groupss{
+            display: flex;
+            gap:16px;
+        }
+.social-link.green:hover{
+background-color: #31d0aa;
+}
+.container.footer-left{
+    margin-right: 120px;
+}
 /* #endregion Footer */
