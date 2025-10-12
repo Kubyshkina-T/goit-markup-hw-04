@@ -382,10 +382,10 @@ display: flex;
         border-right: 1px solid #E7E9FC;
         }
 .li-portfolio {
+transition: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1),
+transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
 width: calc((100% - 24px * 2) / 3);
-transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
-transform 250ms cubic-bezier(0.4, 0, 0.2, 1),
-box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1);
+/* transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) */
 cursor: pointer;
    
 }
@@ -433,6 +433,7 @@ transition: box-shadow 0px 1px 6px rgba(46, 47, 66, 0.08),
 .portfolio-wraper{
     position: relative;
     overflow: hidden;
+    transition: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* #endregion Section Four */
@@ -441,9 +442,11 @@ transition: box-shadow 0px 1px 6px rgba(46, 47, 66, 0.08),
 .footer {
     background-color:#2E2F42 ;
     padding: 100px 0;
-
 }
 
+.container.footer-left {
+    margin-right: 120px;
+}
 .logo-light {
 color: #F4F4FD;
     font-size: 18px;
@@ -481,7 +484,7 @@ align-content: left;
 line-height: 1.5;
 letter-spacing: 0.02em;
 }
-.social-icon-groups{
+/* .social-icon-groupss{
     padding-right: 16px;
     width: 40px;
         height: 40px;
@@ -492,14 +495,14 @@ letter-spacing: 0.02em;
         justify-content: center;
         transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
         cursor: pointer;
-    } 
+    }  */
     .container.footer-social{
         margin-left: 0px;
         padding-left: 0px;
     }
 .all-footer{
 display: flex;
-    align-items: baseline;
+align-items: baseline;
 } 
         .social-icon-groupss{
             display: flex;
@@ -509,7 +512,15 @@ display: flex;
 .social-link.green:focus {
 background-color: #31d0aa;
 }
-.footer-left{
-    margin-right: 120px;
+
+.social-link.green{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: rgba(77, 90, 229, 1);
 }
 /* #endregion Footer */
